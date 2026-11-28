@@ -10,11 +10,11 @@ from model import MedVisionCNN
 
 # Anatomical class labels
 CLASS_NAMES = [
-    "Heart",
-    "Lungs",
-    "Liver",
     "Brain",
-    "Kidneys"
+    "Heart",
+    "Kidneys",
+    "Liver",
+    "Lungs"
 ]
 
 DEVICE = torch.device(
